@@ -1,5 +1,5 @@
 ** ChainX - Blockchain Operations Management System
-** ** Enhanced Supply Chain Transparency
+* Enhanced Supply Chain Transparency
     <h>
         Blockchain technology provides a transparent and immutable ledger for tracking the movement of goods across the supply chain. This ensures accountability, reduces fraud, and enhances trust among stakeholders.
     </h2>
