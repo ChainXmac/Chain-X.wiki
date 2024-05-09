@@ -3,12 +3,10 @@
 #+BEGIN_QUOTE
 /Blockchain technology provides a transparent and immutable ledger for tracking the movement of goods across the supply chain. This ensures accountability, reduces fraud, and enhances trust among stakeholders./
 #+END_QUOTE
- 
-
-    <button class="benefit-button yellow-button" onclick="toggleDetails('automation')">Efficient Smart Contract Automation</button>
-    <div id="automation-details" class="benefit-details">
-        Smart contracts, powered by blockchain technology, automate and enforce the execution of agreements such as procurement contracts, payment terms, and service level agreements. This streamlines operations and reduces reliance on intermediaries.
-    </div>
+** Efficient Smart Contract Automation
+#+BEGIN_QUOTE
+/Smart contracts, powered by blockchain technology, automate and enforce the execution of agreements such as procurement contracts, payment terms, and service level agreements. This streamlines operations and reduces reliance on intermediaries./
+#+END_QUOTE 
 
     <button class="benefit-button blue-button" onclick="toggleDetails('tracking')">Real-Time Inventory Tracking</button>
     <div id="tracking-details" class="benefit-details">
