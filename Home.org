@@ -7,19 +7,19 @@
 #+BEGIN_QUOTE
 /Smart contracts, powered by blockchain technology, automate and enforce the execution of agreements such as procurement contracts, payment terms, and service level agreements. This streamlines operations and reduces reliance on intermediaries./
 #+END_QUOTE 
-** Real-Time Inventory Tracking
+** [[Real-Time Inventory Tracking]]
 #+BEGIN_QUOTE
 /Blockchain enables real-time tracking of inventory across multiple locations, ensuring accurate and up-to-date inventory information. This minimizes stockouts, overstocking, and discrepancies in inventory records./
 #+END_QUOTE
-** Quality Assurance & Compliance
+** [[Quality Assurance & Compliance]]
 #+BEGIN_QUOTE
 /Blockchain technology ensures the authenticity and quality of products throughout the manufacturing process. Immutable records on the blockchain verify compliance with regulatory standards, facilitate recalls, and enhance product traceability./
 #+END_QUOTE
-** Optimized Asset Management
+** [[Optimized Asset Management]]
 #+BEGIN_QUOTE
 /Blockchain-based asset management tracks the lifecycle of equipment, machinery, and vehicles, optimizing asset utilization and scheduling preventive maintenance. This reduces downtime and improves operational efficiency./
 #+END_QUOTE
-** Secure Payment & Settlement
+** [[Secure Payment & Settlement]]
 #+BEGIN_QUOTE
 /Blockchain technology facilitates secure and efficient payment and settlement processes using cryptocurrencies or stablecoins. This enables instant, low-cost transactions, bypassing traditional financial intermediaries./
 #+END_QUOTE
