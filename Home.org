@@ -3,7 +3,7 @@
 #+BEGIN_QUOTE
 /Blockchain technology provides a transparent and immutable ledger for tracking the movement of goods across the supply chain. This ensures accountability, reduces fraud, and enhances trust among stakeholders./
 #+END_QUOTE
-** Efficient Smart Contract Automation
+** [[Efficient Smart Contract Automation]]
 #+BEGIN_QUOTE
 /Smart contracts, powered by blockchain technology, automate and enforce the execution of agreements such as procurement contracts, payment terms, and service level agreements. This streamlines operations and reduces reliance on intermediaries./
 #+END_QUOTE 
