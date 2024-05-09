@@ -15,27 +15,13 @@
 #+BEGIN_QUOTE
 /Blockchain technology ensures the authenticity and quality of products throughout the manufacturing process. Immutable records on the blockchain verify compliance with regulatory standards, facilitate recalls, and enhance product traceability./
 #+END_QUOTE
-** Optimized Asset Management</button>
+** Optimized Asset Management
 #+BEGIN_QUOTE
 /Blockchain-based asset management tracks the lifecycle of equipment, machinery, and vehicles, optimizing asset utilization and scheduling preventive maintenance. This reduces downtime and improves operational efficiency./
 #+END_QUOTE
-    <button class="benefit-button yellow-button" onclick="toggleDetails('settlement')">Secure Payment & Settlement</button>
-    <div id="settlement-details" class="benefit-details">
-        Blockchain technology facilitates secure and efficient payment and settlement processes using cryptocurrencies or stablecoins. This enables instant, low-cost transactions, bypassing traditional financial intermediaries.
-    </div>
-</div>
+** Secure Payment & Settlement
+#+BEGIN_QUOTE
+/Blockchain technology facilitates secure and efficient payment and settlement processes using cryptocurrencies or stablecoins. This enables instant, low-cost transactions, bypassing traditional financial intermediaries./
+#+END_QUOTE
 
-<script>
-    function toggleDetails(benefit) {
-        var detailsElement = document.getElementById(benefit + '-details');
-        if (detailsElement.style.display === 'none') {
-            detailsElement.style.display = 'block';
-        } else {
-            detailsElement.style.display = 'none';
-        }
-    }
-</script>
-
-</body>
-</html>
 
